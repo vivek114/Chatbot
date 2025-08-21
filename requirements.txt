@@ -1,0 +1,9 @@
+langchain==0.2.14
+langchain-openai==0.1.22
+openai==1.40.6
+pydantic==2.8.2
+requests==2.32.3
+python-dotenv==1.0.1
+PyYAML==6.0.2
+pytest==8.3.2
+rich==13.8.0

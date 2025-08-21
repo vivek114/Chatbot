@@ -1,0 +1,4 @@
+2025-08-19 10:22:01,234 INFO Starting service Checkout
+2025-08-19 10:22:03,910 ERROR java.lang.NullPointerException: Payment id is null
+    at com.acme.payments.PaymentService.charge(PaymentService.java:92)
+    at com.acme.checkout.CheckoutController.post(CheckoutController.java:47)
